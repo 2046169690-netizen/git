@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="map_night.net.xml" />
+        <route-files value="traffic_night.rou.xml" />
+    </input>
+    <time>
+        <begin value="0" />
+        <end value="7200" />
+    </time>
+    <processing>
+        <ignore-route-errors value="true" />
+    </processing>
+</sumoConfiguration>
